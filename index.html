@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -5,170 +6,725 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Afra Anzum — optical sensing, photonics, biomedical engineering and research.">
 <title>Afra Anzum | Research Portfolio</title>
+
 <style>
-:root{--navy:#102b49;--blue:#28628a;--ink:#1c2c3d;--muted:#647487;--line:#d9e1e8;--paper:#f7f8fa;--white:#fff;--max:1160px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.6;background:#fff}
-a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}
-.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
-header{height:auto;min-height:70px;border-bottom:1px solid var(--line);background:#fff}
-nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{font-size:1.55rem;font-weight:bold;color:var(--navy);white-space:nowrap}
-.navlinks{display:flex;gap:25px;flex-wrap:wrap;font-size:.98rem}
+:root{
+--navy:#102b49;
+--blue:#28628a;
+--ink:#1c2c3d;
+--muted:#647487;
+--line:#d9e1e8;
+--paper:#f7f8fa;
+--white:#fff;
+--max:1160px
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
+body{
+margin:0;
+color:var(--ink);
+font-family:Georgia,"Times New Roman",serif;
+line-height:1.6;
+background:#fff
+}
+
+a{color:inherit;text-decoration:none}
+a:hover{text-decoration:underline}
+
+.wrap{
+width:min(var(--max),calc(100% - 48px));
+margin:auto
+}
+
+header{
+height:auto;
+min-height:70px;
+border-bottom:1px solid var(--line);
+background:#fff
+}
+
+nav{
+min-height:70px;
+display:flex;
+align-items:center;
+justify-content:space-between;
+gap:24px
+}
+
+.brand{
+font-size:1.55rem;
+font-weight:bold;
+color:var(--navy);
+white-space:nowrap
+}
+
+.navlinks{
+display:flex;
+gap:25px;
+flex-wrap:wrap;
+font-size:.98rem
+}
+
 .navlinks a{color:#33465a}
-.hero{background:linear-gradient(105deg,#102b49 0%,#153b60 52%,#234f6c 100%);color:#fff;padding:55px 0 48px}
-.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
-.kicker{font:700 .75rem/1.4 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#a9d2e1}
-h1{font-size:clamp(3rem,6vw,5.4rem);line-height:1.02;margin:18px 0 20px;letter-spacing:-1.5px}
-.statement{font-size:clamp(1.35rem,2.5vw,2rem);line-height:1.3;margin:0 0 18px;max-width:650px}
-.role{font-style:italic;color:#d4e0ea;font-size:1.04rem}
-.hero-visual{background:#fff;padding:9px;border-radius:3px;box-shadow:0 18px 50px #071a2b55}
-.hero-visual img{display:block;width:100%;height:auto}
-.cta{display:inline-block;margin-top:24px;padding:10px 17px;border:1px solid #dce8f0;border-radius:3px;font-size:.95rem}
+
+.hero{
+background:linear-gradient(105deg,#102b49 0%,#153b60 52%,#234f6c 100%);
+color:#fff;
+padding:55px 0 48px
+}
+
+.hero-grid{
+display:grid;
+grid-template-columns:1.02fr .98fr;
+gap:44px;
+align-items:center
+}
+
+.kicker{
+font:700 .75rem/1.4 Arial,sans-serif;
+letter-spacing:2px;
+text-transform:uppercase;
+color:#a9d2e1
+}
+
+h1{
+font-size:clamp(3rem,6vw,5.4rem);
+line-height:1.02;
+margin:18px 0 20px;
+letter-spacing:-1.5px
+}
+
+.statement{
+font-size:clamp(1.35rem,2.5vw,2rem);
+line-height:1.3;
+margin:0 0 18px;
+max-width:650px
+}
+
+.role{
+font-style:italic;
+color:#d4e0ea;
+font-size:1.04rem
+}
+
+.hero-visual{
+background:#fff;
+padding:9px;
+border-radius:3px;
+box-shadow:0 18px 50px #071a2b55
+}
+
+.hero-visual img{
+display:block;
+width:100%;
+height:auto
+}
+
+.cta{
+display:inline-block;
+margin-top:24px;
+padding:10px 17px;
+border:1px solid #dce8f0;
+border-radius:3px;
+font-size:.95rem
+}
+
 section{padding:56px 0}
-.section-head{display:flex;align-items:center;gap:22px;margin-bottom:22px}
-h2{font-size:2.05rem;color:var(--navy);margin:0;white-space:nowrap}
-.rule{height:1px;background:#cbd5df;flex:1}
-.intro{max-width:850px;color:#536476;font-size:1.1rem}
-.news{display:grid;grid-template-columns:1.1fr 1fr 1fr;gap:28px;align-items:center}
-.news-item{border-left:1px solid #cbd5df;padding-left:22px}
-.news-item small{font:700 .78rem Arial,sans-serif;color:var(--blue)}
-.news-item h3{font-size:1.2rem;line-height:1.3;color:var(--navy);margin:5px 0}
-.news-item p{margin:0;color:var(--muted);font-size:.96rem}
-.research-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.research-card{border:1px solid var(--line);background:#fff}
-.research-card img{display:block;width:100%;height:170px;object-fit:cover;background:#edf1f4}
-.research-card .body{padding:17px 18px 20px}
-.research-card h3{font-size:1.22rem;line-height:1.25;color:var(--navy);margin:0 0 7px}
-.research-card p{font-size:.96rem;color:var(--muted);margin:0}
-.feature{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
-.feature img{width:100%;height:auto;border:1px solid var(--line)}
+
+.section-head{
+display:flex;
+align-items:center;
+gap:22px;
+margin-bottom:22px
+}
+
+h2{
+font-size:2.05rem;
+color:var(--navy);
+margin:0;
+white-space:nowrap
+}
+
+.rule{
+height:1px;
+background:#cbd5df;
+flex:1
+}
+
+.intro{
+max-width:850px;
+color:#536476;
+font-size:1.1rem
+}
+
+.news{
+display:grid;
+grid-template-columns:1.1fr 1fr 1fr;
+gap:28px;
+align-items:center
+}
+
+.news-item{
+border-left:1px solid #cbd5df;
+padding-left:22px
+}
+
+.news-item small{
+font:700 .78rem Arial,sans-serif;
+color:var(--blue)
+}
+
+.news-item h3{
+font-size:1.2rem;
+line-height:1.3;
+color:var(--navy);
+margin:5px 0
+}
+
+.news-item p{
+margin:0;
+color:var(--muted);
+font-size:.96rem
+}
+
+.research-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:22px
+}
+
+.research-card{
+border:1px solid var(--line);
+background:#fff
+}
+
+.research-card img{
+display:block;
+width:100%;
+height:170px;
+object-fit:cover;
+background:#edf1f4
+}
+
+.research-card .body{
+padding:17px 18px 20px
+}
+
+.research-card h3{
+font-size:1.22rem;
+line-height:1.25;
+color:var(--navy);
+margin:0 0 7px
+}
+
+.research-card p{
+font-size:.96rem;
+color:var(--muted);
+margin:0
+}
+
+.feature{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:38px;
+align-items:center
+}
+
+.feature img{
+width:100%;
+height:auto;
+border:1px solid var(--line)
+}
+
+/* NEW: Research overview image layout */
+
+.research-images{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:16px;
+align-items:start
+}
+
+.research-images figure{
+margin:0;
+min-width:0
+}
+
+.research-images img{
+display:block;
+width:100%;
+height:210px;
+object-fit:contain;
+background:#fff;
+border:1px solid var(--line);
+padding:5px
+}
+
+.research-images figcaption{
+font:.82rem/1.5 Arial,sans-serif;
+color:var(--muted);
+margin-top:8px
+}
+
 .feature-copy p{color:var(--muted)}
-.textlink{color:var(--blue);font-weight:bold}
+
+.textlink{
+color:var(--blue);
+font-weight:bold
+}
+
 .band{background:var(--paper)}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.skill{border-top:2px solid var(--blue);padding-top:12px}
-.skill h3{color:var(--navy);font-size:1.15rem;margin:0 0 5px}
-.skill p{color:var(--muted);margin:0;font-size:.95rem}
-.timeline{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
-.timeline article{padding:18px 0;border-bottom:1px solid var(--line)}
-.timeline h3{color:var(--navy);margin:0 0 4px;font-size:1.15rem}
-.timeline p{color:var(--muted);margin:0}
-.contact{background:var(--navy);color:#fff}
-.contact h2{color:#fff}.contact p{color:#d2dce6;max-width:760px}
-.contact a{color:#b9dce8;text-decoration:underline}
-footer{background:#0b2035;color:#c0ccd7;padding:18px 0;font: .85rem Arial,sans-serif}
-.caption{font: .8rem/1.5 Arial,sans-serif;color:#7b8793;margin-top:8px}
-@media(max-width:780px){.wrap{width:min(100% - 32px,var(--max))}.navlinks{gap:10px 15px;font-size:.85rem}nav{align-items:flex-start;flex-direction:column;padding:14px 0}.hero-grid,.feature{grid-template-columns:1fr}.hero-visual{max-width:700px}.news{grid-template-columns:1fr}.news-item{border-left:0;border-top:1px solid #cbd5df;padding:14px 0 0}.research-grid,.skills,.timeline{grid-template-columns:1fr}section{padding:42px 0}.section-head{gap:12px}h2{font-size:1.7rem}}
+
+.skills{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:24px
+}
+
+.skill{
+border-top:2px solid var(--blue);
+padding-top:12px
+}
+
+.skill h3{
+color:var(--navy);
+font-size:1.15rem;
+margin:0 0 5px
+}
+
+.skill p{
+color:var(--muted);
+margin:0;
+font-size:.95rem
+}
+
+.timeline{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:22px
+}
+
+.timeline article{
+padding:18px 0;
+border-bottom:1px solid var(--line)
+}
+
+.timeline h3{
+color:var(--navy);
+margin:0 0 4px;
+font-size:1.15rem
+}
+
+.timeline p{
+color:var(--muted);
+margin:0
+}
+
+.contact{
+background:var(--navy);
+color:#fff
+}
+
+.contact h2{color:#fff}
+
+.contact p{
+color:#d2dce6;
+max-width:760px
+}
+
+.contact a{
+color:#b9dce8;
+text-decoration:underline
+}
+
+footer{
+background:#0b2035;
+color:#c0ccd7;
+padding:18px 0;
+font:.85rem Arial,sans-serif
+}
+
+.caption{
+font:.8rem/1.5 Arial,sans-serif;
+color:#7b8793;
+margin-top:8px
+}
+
+@media(max-width:780px){
+
+.wrap{
+width:min(100% - 32px,var(--max))
+}
+
+.navlinks{
+gap:10px 15px;
+font-size:.85rem
+}
+
+nav{
+align-items:flex-start;
+flex-direction:column;
+padding:14px 0
+}
+
+.hero-grid,.feature{
+grid-template-columns:1fr
+}
+
+.hero-visual{max-width:700px}
+
+.news{grid-template-columns:1fr}
+
+.news-item{
+border-left:0;
+border-top:1px solid #cbd5df;
+padding:14px 0 0
+}
+
+.research-grid,.skills,.timeline{
+grid-template-columns:1fr
+}
+
+.research-images{
+grid-template-columns:1fr
+}
+
+.research-images img{
+height:auto;
+max-height:320px
+}
+
+section{padding:42px 0}
+
+.section-head{gap:12px}
+
+h2{font-size:1.7rem}
+
+}
 </style>
 </head>
+
 <body>
-<header><div class="wrap"><nav>
+
+<header>
+<div class="wrap">
+<nav>
 <a class="brand" href="#home">Afra Anzum</a>
-<div class="navlinks"><a href="#research">Research</a><a href="#experience">Experience</a><a href="#publications">Publications</a><a href="#awards">Awards</a><a href="#cv">CV</a><a href="#contact">Contact</a></div>
-</nav></div></header>
+
+<div class="navlinks">
+<a href="#research">Research</a>
+<a href="#experience">Experience</a>
+<a href="#publications">Publications</a>
+<a href="#awards">Awards</a>
+<a href="#cv">CV</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</div>
+</header>
 
 <main id="home">
-<section class="hero"><div class="wrap hero-grid">
+
+<section class="hero">
+<div class="wrap hero-grid">
+
 <div>
 <div class="kicker">Optical sensing · Photonics · Biomedical engineering</div>
+
 <h1>Afra Anzum</h1>
-<p class="statement">I Develop Optical and Electronic Sensing Technologies for Biomedical Applications.</p>
-<p class="role">Ph.D. Researcher · Electrical and Computer Engineering<br>North Carolina State University</p>
+
+<p class="statement">
+I Develop Optical and Electronic Sensing Technologies for Biomedical Applications.
+</p>
+
+<p class="role">
+Ph.D. Researcher · Electrical and Computer Engineering<br>
+North Carolina State University
+</p>
+
 <a class="cta" href="#research">Explore my research&nbsp; →</a>
 </div>
-</div></section>
 
-<section><div class="wrap">
-<div class="section-head"><h2>Research focus</h2><div class="rule"></div></div>
-<p class="intro">My research focuses on the development of optical and optoelectronic sensing approaches for continuous, real-time monitoring of physiological changes in biomedical applications. I combine multispectral optical measurements, fluorescence-based detection, sensor electronics, and experimental data analysis to investigate noninvasive and in-line sensing strategies. This work brings together photonics, electrical engineering, and biomedical research, with an emphasis on translating optical measurements into useful physiological information.</p>
-</div></section>
-
-<section class="band" id="research"><div class="wrap">
-<div class="section-head"><h2>Research overview</h2><div class="rule"></div></div>
-<div class="feature" style="grid-template-columns:1fr 1fr;gap:30px">
-<div>
-<p class="intro">My research develops sensor systems for continuous physiological monitoring during organ perfusion, including a tissue-mounted multispectral oximeter for real-time tissue oxygenation measurement and inertial sensing to quantify organ motility. I also investigate fluorescence-based optical sensing for real-time perfusate analysis.</p>
-<p><a class="textlink" href="https://scholar.google.com/citations?view_op=list_works&user=78PkTZkAAAAJ&sortby=pubdate" target="_blank" rel="noopener">Explore my research on Google Scholar →</a></p>
 </div>
-<div><img src="optical-system-setup.png" alt="Optical sensing system schematic and custom experimental enclosure">
-</div>
-</div></section>
-
-
-
-<section class="band" id="experience"><div class="wrap">
-<div class="section-head"><h2>Experience & education</h2><div class="rule"></div></div>
-<div class="timeline">
-<article><h3>Ph.D. in Electrical and Computer Engineering</h3><p>North Carolina State University · Optical and bioelectronic sensing research.</p></article>
-<article><h3>M.S. in Electrical Engineering</h3><p>North Carolina State University.</p></article>
-<article><h3>Lecturer</h3><p>Prime University · Undergraduate teaching in circuit analysis, engineering drawing, and signal processing.</p></article>
-<article><h3>B.Sc. in Electronics and Telecommunication Engineering</h3><p>Rajshahi University of Engineering and Technology.</p></article>
-</div>
-</div></section>
-
-<section><div class="wrap">
-<div class="section-head"><h2>Technical capabilities</h2><div class="rule"></div></div>
-<div class="skills">
-<div class="skill"><h3>Optics & photonics</h3><p>Optical sensing, multispectral measurements, fluorescence, optoelectronic systems.</p></div>
-<div class="skill"><h3>Electronics & hardware</h3><p>PCB development, sensor integration, microsoldering, prototyping.</p></div>
-<div class="skill"><h3>Real-time sensing systems</h3><p>Continuous optical measurements, sensor integration, experimental monitoring workflows.</p></div>
-<div class="skill"><h3>Signal & data analysis</h3><p>Signal processing, optical data analysis, quantitative modeling.</p></div>
-<div class="skill"><h3>Experimental research</h3><p>Experimental design, optical setup development, measurement workflows.</p></div>
-<div class="skill"><h3>Research communication</h3><p>Technical presentations, engineering instruction, research mentoring.</p></div>
-</div>
-</div></section>
-
-<section class="band" id="publications"><div class="wrap">
-<div class="section-head"><h2>Publications</h2><div class="rule"></div></div>
-<p class="intro">Selected peer-reviewed publications and conference contributions.</p>
-<p><a class="textlink" href="https://scholar.google.com/citations?view_op=list_works&user=78PkTZkAAAAJ&sortby=pubdate" target="_blank" rel="noopener">View Google Scholar profile →</a></p>
-</div></section>
-
-<section class="band" id="cv"><div class="wrap">
-<div class="section-head"><h2>Curriculum vitae</h2><div class="rule"></div></div>
-<p class="intro">Download my CV for a summary of my education, research experience, technical skills, publications, and professional activities.</p>
-<p><a class="cta" style="color:var(--navy);border-color:var(--blue)" href="Afra_Anzum_CV.pdf" target="_blank" rel="noopener">View / Download CV (PDF) →</a></p>
-</div></section>
-
-<section id="awards"><div class="wrap">
-<div class="section-head"><h2>Awards & leadership</h2><div class="rule"></div></div>
-<div class="timeline">
-<article><h3>NC State College of Engineering Graduate Merit Award</h3><p>Academic and research recognition.</p></article>
-<article><h3>CMI research awards</h3><p>CMI Ideation Award · CMI Young Scholars Program Award · CMI Honors Research Mentors Award.</p></article>
-<article><h3>Graduate Student Association 3MT</h3><p>Second-place recognition in the NC State Graduate Student Association Three-Minute Thesis competition.</p></article>
-<article><h3>ECE Graduate Student Association</h3><p>Vice President; previously served as Treasurer.</p></article>
-</div>
-</div></section>
-
-<section class="contact" id="about"><div class="wrap">
-<div class="section-head"><h2>About</h2><div class="rule" style="background:#60758a"></div></div>
-<p>I am an Electrical and Computer Engineering Researcher with experience in university teaching, interdisciplinary biomedical research, and graduate student leadership. I am interested in research and development opportunities involving optics, photonics, optoelectronics, and biomedical technologies.</p>
-</div></section>
-<section class="contact" id="contact" style="padding-top:0">
-  <div class="wrap">
-    <div class="section-head">
-      <h2>Contact</h2>
-      <div class="rule" style="background:#60758a"></div>
-    </div>
-
-    <p>For professional inquiries, research collaborations, and industry opportunities:</p>
-
-    <p>
-      <strong>Email:</strong>
-      <a href="mailto:aanzum@ncsu.edu">aanzum@ncsu.edu</a><br>
-
-      <strong>LinkedIn:</strong>
-      <a href="https://www.linkedin.com/in/afraanzumerina/"
-         target="_blank" rel="noopener">Connect with me on LinkedIn →</a><br>
-
-      <strong>CV:</strong>
-      <a href="Afra_Anzum_CV.pdf" target="_blank" rel="noopener">
-        View or download CV →
-      </a>
-    </p>
-  </div>
 </section>
-```
+
+<section>
+<div class="wrap">
+
+<div class="section-head">
+<h2>Research focus</h2>
+<div class="rule"></div>
+</div>
+
+<p class="intro">
+My research focuses on the development of optical and optoelectronic sensing approaches for continuous, real-time monitoring of physiological changes in biomedical applications. I combine multispectral optical measurements, fluorescence-based detection, sensor electronics, and experimental data analysis to investigate noninvasive and in-line sensing strategies. This work brings together photonics, electrical engineering, and biomedical research, with an emphasis on translating optical measurements into useful physiological information.
+</p>
+
+</div>
+</section>
+
+<section class="band" id="research">
+<div class="wrap">
+
+<div class="section-head">
+<h2>Research overview</h2>
+<div class="rule"></div>
+</div>
+
+<div class="feature" style="grid-template-columns:1fr 1.2fr;gap:30px">
+
+<div>
+
+<p class="intro">
+My research develops sensor systems for continuous physiological monitoring during organ perfusion, including a tissue-mounted multispectral oximeter for real-time tissue oxygenation measurement and inertial sensing to quantify organ motility. I also investigate fluorescence-based optical sensing for real-time perfusate analysis.
+</p>
+
+<p>
+<a class="textlink"
+href="https://scholar.google.com/citations?view_op=list_works&user=78PkTZkAAAAJ&sortby=pubdate"
+target="_blank" rel="noopener">
+Explore my research on Google Scholar →
+</a>
+</p>
+
+</div>
+
+<div class="research-images">
+
+<figure>
+<img src="optical-system-setup.png"
+alt="Optical sensing system schematic and custom experimental enclosure">
+<figcaption>
+Optical sensing system and experimental setup
+</figcaption>
+</figure>
+
+<figure>
+<img src="tissue-oximeter.png"
+alt="Wireless multispectral tissue oximeter for tissue oxygenation monitoring">
+<figcaption>
+Wireless multispectral tissue oximeter for continuous tissue oxygenation monitoring
+</figcaption>
+</figure>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="band" id="experience">
+<div class="wrap">
+
+<div class="section-head">
+<h2>Experience & education</h2>
+<div class="rule"></div>
+</div>
+
+<div class="timeline">
+
+<article>
+<h3>Ph.D. in Electrical and Computer Engineering</h3>
+<p>North Carolina State University · Optical and bioelectronic sensing research.</p>
+</article>
+
+<article>
+<h3>M.S. in Electrical Engineering</h3>
+<p>North Carolina State University.</p>
+</article>
+
+<article>
+<h3>Lecturer</h3>
+<p>Prime University · Undergraduate teaching in circuit analysis, engineering drawing, and signal processing.</p>
+</article>
+
+<article>
+<h3>B.Sc. in Electronics and Telecommunication Engineering</h3>
+<p>Rajshahi University of Engineering and Technology.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+
+<div class="section-head">
+<h2>Technical capabilities</h2>
+<div class="rule"></div>
+</div>
+
+<div class="skills">
+
+<div class="skill">
+<h3>Optics & photonics</h3>
+<p>Optical sensing, multispectral measurements, fluorescence, optoelectronic systems.</p>
+</div>
+
+<div class="skill">
+<h3>Electronics & hardware</h3>
+<p>PCB development, sensor integration, microsoldering, prototyping.</p>
+</div>
+
+<div class="skill">
+<h3>Real-time sensing systems</h3>
+<p>Continuous optical measurements, sensor integration, experimental monitoring workflows.</p>
+</div>
+
+<div class="skill">
+<h3>Signal & data analysis</h3>
+<p>Signal processing, optical data analysis, quantitative modeling.</p>
+</div>
+
+<div class="skill">
+<h3>Experimental research</h3>
+<p>Experimental design, optical setup development, measurement workflows.</p>
+</div>
+
+<div class="skill">
+<h3>Research communication</h3>
+<p>Technical presentations, engineering instruction, research mentoring.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="band" id="publications">
+<div class="wrap">
+
+<div class="section-head">
+<h2>Publications</h2>
+<div class="rule"></div>
+</div>
+
+<p class="intro">
+Selected peer-reviewed publications and conference contributions.
+</p>
+
+<p>
+<a class="textlink"
+href="https://scholar.google.com/citations?view_op=list_works&user=78PkTZkAAAAJ&sortby=pubdate"
+target="_blank" rel="noopener">
+View Google Scholar profile →
+</a>
+</p>
+
+</div>
+</section>
+
+<section class="band" id="cv">
+<div class="wrap">
+
+<div class="section-head">
+<h2>Curriculum vitae</h2>
+<div class="rule"></div>
+</div>
+
+<p class="intro">
+Download my CV for a summary of my education, research experience, technical skills, publications, and professional activities.
+</p>
+
+<p>
+<a class="cta"
+style="color:var(--navy);border-color:var(--blue)"
+href="Afra_Anzum_CV.pdf"
+target="_blank" rel="noopener">
+View / Download CV (PDF) →
+</a>
+</p>
+
+</div>
+</section>
+
+<section id="awards">
+<div class="wrap">
+
+<div class="section-head">
+<h2>Awards & leadership</h2>
+<div class="rule"></div>
+</div>
+
+<div class="timeline">
+
+<article>
+<h3>NC State College of Engineering Graduate Merit Award</h3>
+<p>Academic and research recognition.</p>
+</article>
+
+<article>
+<h3>CMI research awards</h3>
+<p>CMI Ideation Award · CMI Young Scholars Program Award · CMI Honors Research Mentors Award.</p>
+</article>
+
+<article>
+<h3>Graduate Student Association 3MT</h3>
+<p>Second-place recognition in the NC State Graduate Student Association Three-Minute Thesis competition.</p>
+</article>
+
+<article>
+<h3>ECE Graduate Student Association</h3>
+<p>Vice President; previously served as Treasurer.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section class="contact" id="about">
+<div class="wrap">
+
+<div class="section-head">
+<h2>About</h2>
+<div class="rule" style="background:#60758a"></div>
+</div>
+
+<p>
+I am an Electrical and Computer Engineering Researcher with experience in university teaching, interdisciplinary biomedical research, and graduate student leadership. I am interested in research and development opportunities involving optics, photonics, optoelectronics, and biomedical technologies.
+</p>
+
+</div>
+</section>
+
+<section class="contact" id="contact" style="padding-top:0">
+<div class="wrap">
+
+<div class="section-head">
+<h2>Contact</h2>
+<div class="rule" style="background:#60758a"></div>
+</div>
+
+<p>For professional inquiries, research collaborations, and industry opportunities:</p>
+
+<p>
+<strong>Email:</strong>
+<a href="mailto:aanzum@ncsu.edu">aanzum@ncsu.edu</a><br>
+
+<strong>LinkedIn:</strong>
+<a href="https://www.linkedin.com/in/afraanzumerina/"
+target="_blank" rel="noopener">
+Connect with me on LinkedIn →
+</a><br>
+
+<strong>CV:</strong>
+<a href="Afra_Anzum_CV.pdf" target="_blank" rel="noopener">
+View or download CV →
+</a>
+</p>
+
+</div>
+</section>
+
 </main>
-<footer><div class="wrap">© 2026 Afra Anzum · Research portfolio</div></footer>
-</body></html>
+
+<footer>
+<div class="wrap">
+© 2026 Afra Anzum · Research portfolio
+</div>
+</footer>
+
+</body>
+</html>
